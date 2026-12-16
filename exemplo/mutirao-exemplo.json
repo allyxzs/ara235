@@ -1,0 +1,30 @@
+{
+  "mutirao": "Pintura da quadra (exemplo fictício)",
+  "tarefas": [
+    {"titulo": "Lixar e preparar as paredes", "papel": "Preparação",
+     "responsavel": "Ana", "status": "concluida",
+     "voluntarios_necessarios": 3, "voluntarios": ["Ana", "Beto", "Cida"]},
+    {"titulo": "Pintar o fundo azul", "papel": "Pintura",
+     "responsavel": "Davi", "status": "em_andamento",
+     "voluntarios_necessarios": 4, "voluntarios": ["Davi", "Elisa", "Fabio"]},
+    {"titulo": "Marcar as linhas da quadra", "papel": "Marcação",
+     "responsavel": "Gabi", "status": "pendente",
+     "voluntarios_necessarios": 2, "voluntarios": ["Gabi", "Heitor"]},
+    {"titulo": "Montar o lanche coletivo", "papel": "Cozinha",
+     "responsavel": "Cida", "status": "pendente",
+     "voluntarios_necessarios": 2, "voluntarios": ["Cida", "Ana"]},
+    {"titulo": "Fotografar antes e depois", "papel": "Registro",
+     "responsavel": "", "status": "pendente",
+     "voluntarios_necessarios": 1, "voluntarios": []},
+    {"titulo": "Recolher e lavar o material", "papel": "Limpeza",
+     "responsavel": "Beto", "status": "pendente",
+     "voluntarios_necessarios": 3, "voluntarios": ["Beto", "Fabio"]}
+  ],
+  "materiais": [
+    {"item": "Tinta azul (latas)", "necessario": 6, "conseguido": 6, "responsavel": "Davi"},
+    {"item": "Rolinhos e pincéis", "necessario": 12, "conseguido": 9, "responsavel": "Elisa"},
+    {"item": "Fita crepe (rolos)", "necessario": 8, "conseguido": 8, "responsavel": "Gabi"},
+    {"item": "Lonas de proteção", "necessario": 4, "conseguido": 2, "responsavel": "Ana"},
+    {"item": "Lanches e suco (kits)", "necessario": 20, "conseguido": 20, "responsavel": "Cida"}
+  ]
+}
